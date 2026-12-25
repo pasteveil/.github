@@ -14,6 +14,14 @@
 </p>
 
 <p>
+  <a href="https://chromewebstore.google.com/detail/pasteveil/ppjmfepikimghngabnnlhckcifjgbkpo"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-18181b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=09090b&color=c96442" alt="Install Pasteveil for Chrome" /></a>
+  &nbsp;
+  <a href="https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode"><img src="https://img.shields.io/badge/VS_Code-Marketplace-18181b?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil for VS Code" /></a>
+  &nbsp;
+  <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_pasteveil-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
+</p>
+
+<p>
   <a href="https://pasteveil.com">Website</a> &nbsp;&middot;&nbsp;
   <a href="https://pasteveil.com/docs">Docs</a> &nbsp;&middot;&nbsp;
   <a href="https://pasteveil.com/proof">Live Proof Lab</a> &nbsp;&middot;&nbsp;
