@@ -18,7 +18,7 @@
   &nbsp;
   <a href="https://marketplace.visualstudio.com/items?itemName=pasteveil.pasteveil-vscode"><img src="https://img.shields.io/badge/VS_Code-Marketplace-18181b?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil for VS Code" /></a>
   &nbsp;
-  <a href="https://www.npmjs.com/package/pasteveil"><img src="https://img.shields.io/badge/CLI-npm_pasteveil-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
+  <a href="https://www.npmjs.com/package/@pasteveil/cli"><img src="https://img.shields.io/badge/CLI-@pasteveil%2Fcli-18181b?style=for-the-badge&logo=npm&logoColor=white&labelColor=09090b&color=27272a" alt="Install Pasteveil CLI from npm" /></a>
 </p>
 
 <p>
